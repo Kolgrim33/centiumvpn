@@ -7,15 +7,36 @@ import android.net.VpnService
 import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.launch
 import org.centium.vpn.data.ConnectionState
 import org.centium.vpn.ui.MainActivity
 import org.centium.vpn.vpn.CentiumVpnService
 
 class CentiumTileService : TileService() {
 
+    private val scope = CoroutineScope(Dispatchers.Main)
+    private var watchJob: Job? = null
+
     override fun onStartListening() {
         super.onStartListening()
         updateTileState()
+        // Follow the connection while the panel is open instead of freezing on the first state
+        watchJob?.cancel()
+        watchJob = scope.launch {
+            CentiumVpnService.connectionState
+                .combine(CentiumVpnService.tunnelHeld) { state, held -> state to held }
+                .collect { updateTileState() }
+        }
+    }
+
+    override fun onStopListening() {
+        watchJob?.cancel()
+        watchJob = null
+        super.onStopListening()
     }
 
     override fun onClick() {

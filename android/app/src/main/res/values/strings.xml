@@ -59,6 +59,9 @@
     <string name="settings_always_on_summary">For the strongest protection, make Centium always-on and turn on Block connections without VPN in Android settings.</string>
     <string name="settings_open">Open</string>
     <string name="settings_group_blocking">Blocking</string>
+    <string name="settings_always_on_summary_lockdown">Always-on is on with Block connections without VPN. Android cuts your traffic if Centium ever stops.</string>
+    <string name="settings_always_on_summary_partial">Always-on is on, but Block connections without VPN is off. If Centium stops, your traffic can leave unprotected. Turn it on in Android settings.</string>
+    <string name="settings_always_on_summary_off">Centium isn\'t always-on. If Android stops Centium, your traffic can leave unprotected until it reconnects. Turn on Always-on VPN and Block connections without VPN in Android settings.</string>
     <string name="settings_adblock">Block trackers &amp; ads</string>
     <string name="settings_adblock_summary">Refuse ad and tracking domains across your apps, so pages load lighter and trackers can\'t reach you. It won\'t remove YouTube or in-app ads, and some sites may need adjusting.</string>
     <string name="settings_adblock_allowlist_label">Always allow these domains (one per line)</string>

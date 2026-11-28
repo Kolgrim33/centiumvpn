@@ -58,4 +58,11 @@ class BlocklistRulesTest {
         )
         assertEquals(listOf("keep.com"), result)
     }
+
+    @Test
+    fun hasDomainsRejectsEmptyAndGarbage() {
+        assertEquals(false, BlocklistRules.hasDomains(emptySequence()))
+        assertEquals(false, BlocklistRules.hasDomains(sequenceOf("# only a comment", "", "<html>")))
+        assertEquals(true, BlocklistRules.hasDomains(sequenceOf("# header", "0.0.0.0 tracker.net")))
+    }
 }

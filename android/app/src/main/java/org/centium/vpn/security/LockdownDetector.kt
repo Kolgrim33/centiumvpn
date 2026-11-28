@@ -1,28 +1,23 @@
 package org.centium.vpn.security
 
-import android.content.Context
-import android.net.ConnectivityManager
 import android.os.Build
+import org.centium.vpn.vpn.CentiumVpnService
 
-class LockdownDetector(private val context: Context) {
+/**
+ * Whether Android itself blocks traffic when Centium stops (Always-on VPN with
+ * "Block connections without VPN"). Only the running VpnService can ask the system,
+ * so the answer is [Status.UNKNOWN] while the VPN is off.
+ */
+object LockdownDetector {
 
-    fun isAlwaysOnVpnActive(): Boolean {
-        val cm = context.getSystemService(Context.CONNECTIVITY_SERVICE) as? ConnectivityManager ?: return false
-        return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
-            // Android 10+ provides explicit system VPN lockdown awareness
-            val activeNetwork = cm.activeNetwork
-            val caps = cm.getNetworkCapabilities(activeNetwork)
-            caps != null && caps.hasTransport(android.net.NetworkCapabilities.TRANSPORT_VPN)
-        } else {
-            false
-        }
-    }
+    enum class Status { UNKNOWN, NOT_ALWAYS_ON, ALWAYS_ON, LOCKDOWN }
 
-    fun getLockdownStatusDescription(): String {
-        return if (isAlwaysOnVpnActive()) {
-            "OS-Enforced Lockdown Active: Android blocks all non-VPN traffic at the kernel level."
-        } else {
-            "In-App Fail-Closed Active: Tunnel drops unhandled traffic. For full OS-level protection, enable 'Block connections without VPN' in Android Settings."
+    fun status(): Status {
+        val service = CentiumVpnService.activeServiceInstance ?: return Status.UNKNOWN
+        return when {
+            !service.isAlwaysOn -> Status.NOT_ALWAYS_ON
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q && service.isLockdownEnabled -> Status.LOCKDOWN
+            else -> Status.ALWAYS_ON
         }
     }
 }

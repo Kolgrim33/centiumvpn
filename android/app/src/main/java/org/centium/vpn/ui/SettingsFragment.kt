@@ -21,6 +21,7 @@ import org.centium.vpn.data.BridgeMode
 import org.centium.vpn.data.BridgeType
 import org.centium.vpn.data.ConnectionState
 import org.centium.vpn.databinding.FragmentSettingsBinding
+import org.centium.vpn.security.LockdownDetector
 import org.centium.vpn.tor.BridgeLines
 import org.centium.vpn.update.UpdateManager
 import org.centium.vpn.vpn.CentiumVpnService
@@ -73,6 +74,10 @@ class SettingsFragment : Fragment() {
             }
         }
 
+        viewLifecycleOwner.lifecycleScope.launch {
+            CentiumVpnService.connectionState.collect { renderAlwaysOnSummary() }
+        }
+
         binding.btnOpenWebsite.setOnClickListener {
             try {
                 startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.website_url))))
@@ -107,6 +112,17 @@ class SettingsFragment : Fragment() {
             prefsRepo.saveConfig(updated)
             Toast.makeText(requireContext(), R.string.settings_saved, Toast.LENGTH_SHORT).show()
         }
+    }
+
+    /** Tells the user whether Android will block traffic if Centium stops; only known while connected. */
+    private fun renderAlwaysOnSummary() {
+        val text = when (LockdownDetector.status()) {
+            LockdownDetector.Status.LOCKDOWN -> R.string.settings_always_on_summary_lockdown
+            LockdownDetector.Status.ALWAYS_ON -> R.string.settings_always_on_summary_partial
+            LockdownDetector.Status.NOT_ALWAYS_ON -> R.string.settings_always_on_summary_off
+            LockdownDetector.Status.UNKNOWN -> R.string.settings_always_on_summary
+        }
+        binding.tvAlwaysOnSummary.setText(text)
     }
 
     private fun bridgeButtonFor(mode: BridgeMode, type: BridgeType): Int = when (mode) {

@@ -1,4 +1,4 @@
-# Centium security (trackers + malware) list. Generated 2026-11-23. Do not edit by hand.
+# Centium security (trackers + malware) list. Generated 2026-11-30. Do not edit by hand.
 101com.com
 102.112.2o7.net
 102.122.2o7.net
@@ -47,6 +47,7 @@
 7bpeople.com
 7cnq.net
 82o9v830.com
+914trk.com
 a-ads.com
 a.bestcontentfood.top
 a.mktw.net
@@ -701,15 +702,20 @@ ads10.speedbit.com
 ads180.com
 ads2.contentabc.com
 ads2.femmefab.nl
+ads2.gamecity.net
 ads2.virtual-nights.com
 ads2.xnet.cz
 ads2004.treiberupdate.de
 ads24h.net
 ads3-adnow.com
+ads3.gamecity.net
 ads3.virtual-nights.com
+ads4.gamecity.net
 ads4.virtual-nights.com
 ads4homes.com
 ads5.virtual-nights.com
+ads6.gamecity.net
+ads7.gamecity.net
 adsafeprotected.com
 adsatt.abc.starwave.com
 adsatt.abcnews.starwave.com
@@ -766,6 +772,7 @@ adserver.oddschecker.com
 adserver.omroepzeeland.nl
 adserver.pampa.com.br
 adserver.piksel.mk
+adserver.pl
 adserver.portugalmail.net
 adserver.pressboard.ca
 adserver.sanomawsoy.fi
@@ -1068,6 +1075,7 @@ analytics.cnfanart.com
 analytics.cnnchile.com
 analytics.concorsicartoonito.it
 analytics.corusent.com
+analytics.csasecurityapp.com
 analytics.data.lloydsbankinggroup.com
 analytics.directenergy.ca
 analytics.directenergy.com
@@ -1412,6 +1420,7 @@ bannerpower.com
 banners.adultfriendfinder.com
 banners.amigos.com
 banners.asiafriendfinder.com
+banners.babylon-x.com
 banners.bol.com.br
 banners.cams.com
 banners.czi.cz
@@ -1483,6 +1492,7 @@ benfly.net
 bentleysystems.122.2o7.net
 berlinairportcorporateprd.112.2o7.net
 berp.com
+berrytots.com
 bertelwissenprod.122.2o7.net
 bespoke.iln8.net
 bestboundary.com
@@ -1547,7 +1557,6 @@ blueconic.com
 blueconic.net
 bluekai.com
 bluelithium.com
-bluenest.net
 bluewhaleweb.com
 blushingbeast.com
 blushingbread.com
@@ -1698,6 +1707,7 @@ canshowcase.112.2o7.net
 cantire.122.2o7.net
 canwest.112.2o7.net
 canwestglobal.112.2o7.net
+capablepotato.com
 capcityadvcom.112.2o7.net
 capecodonlinecom.112.2o7.net
 capella.122.2o7.net
@@ -1861,7 +1871,6 @@ click.redditmail.com
 click.uber.com
 click.v.visionlab.es
 click2freemoney.com
-click4.pro
 clickadddilla.com
 clickadu.io
 clickadz.com
@@ -2485,10 +2494,10 @@ freelogs.com
 freepay.com
 freestats.com
 freestats.tv
+freewebcounter.com
 freewheel.com
 freewheel.tv
 freezingbuilding.com
-frequentflesh.com
 freshrelevance.com
 fronttoad.com
 frtyj.com
@@ -2644,7 +2653,6 @@ hammerhearing.com
 hamsterspot.com
 handsomehose.com
 handyfireman.com
-handyincrease.com
 haplesshydrant.com
 harconsumer.112.2o7.net
 harpo.122.2o7.net
@@ -2703,6 +2711,7 @@ hits.sh
 hits.theguardian.com
 hits4me.com
 hitslink.com
+hittail.com
 hlok.qertewrt.com
 hocgeese.com
 hollowafterthought.com
@@ -2752,6 +2761,7 @@ i-i.lt
 i305175.net
 ia.iinfo.cz
 iad.anm.co.uk
+iadnet.com
 ibibo.112.2o7.net
 ibillboard.com
 ice.112.2o7.net
@@ -4305,6 +4315,7 @@ searscom.112.2o7.net
 searshomeservices.112.2o7.net
 searskmartcom.112.2o7.net
 secre.jp
+secretnot.com
 secretspiders.com
 secure.analytics.ihg.com
 secure.webconnect.net
@@ -4939,7 +4950,6 @@ t.leady.com
 t.marketing.goindigo.in
 t.mmtrkr.com
 t.nc0.co
-t.news.browns-restaurants.co.uk
 t.notif-colissimo-laposte.info
 t.pie.org
 t.podcast.co
@@ -5024,6 +5034,7 @@ theadex.com
 theadhost.com
 theadsparks.com
 thebicyclehut.com
+thebugs.ws
 thecrazychili.com
 thedailystarcom.112.2o7.net
 thegroup.112.2o7.net
@@ -5064,6 +5075,7 @@ timelife.122.2o7.net
 timeoutcommunications.122.2o7.net
 timepeople.122.2o7.net
 timepespanol.122.2o7.net
+timeprince.com
 timespctenbest.122.2o7.net
 timeteenpeople.122.2o7.net
 tinybar.com
@@ -5246,6 +5258,7 @@ twyn.com
 tynt.com
 typicalteeth.com
 tyroo.com
+uads.cc
 uarating.com
 ucfunnel.com
 udkcrj.com
@@ -5455,7 +5468,6 @@ widget.educationdynamics.com
 widget.privy.com
 widgets.teads-xo.com
 wikia-ads.wikia.com
-wikiquotations.com
 wileypublishing.112.2o7.net
 win.iqm.com
 window.nixnet.cz
@@ -5497,6 +5509,7 @@ www.kaplanindex.com
 www.photo-ads.co.uk
 www8.glam.com
 wwwpromoter.com
+x-traceur.com
 x6.yakiuchi.com
 xad.com
 xapads.com

@@ -1,4 +1,5 @@
-# Centium security (trackers + malware) list. Generated 2026-11-30. Do not edit by hand.
+# Centium security (trackers + malware) list. Generated 2026-12-07. Do not edit by hand.
+1-1ads.com
 101com.com
 102.112.2o7.net
 102.122.2o7.net
@@ -50,6 +51,7 @@
 914trk.com
 a-ads.com
 a.bestcontentfood.top
+a.gdfsnt.com
 a.mktw.net
 a.pemsrv.com
 a.sakh.com
@@ -428,7 +430,6 @@ adremedy.com
 adreporting.com
 adrevolver.com
 adriver.ru
-adrolays.de
 adrotate.de
 adrotic.girlonthenet.com
 adrta.com
@@ -785,6 +786,8 @@ adserver.twitpic.com
 adserver.virginmedia.com
 adserver.waggonerguide.com
 adserver01.de
+adserver1-images.backbeatmedia.com
+adserver1.backbeatmedia.com
 adserverplus.com
 adserverpub.com
 adserversolutions.com
@@ -949,6 +952,7 @@ ageo1xxsinnorthstarhomepage.112.2o7.net
 agkn.com
 agmsnag.112.2o7.net
 agnvbmaus.112.2o7.net
+agt.p.360.cn
 agwebshots.112.2o7.net
 agyahooag.112.2o7.net
 ah-ha.com
@@ -1380,7 +1384,6 @@ b.videoamp.com
 b3.videoamp.com
 ba.afl.rakuten.co.jp
 babycentercom.112.2o7.net
-backbeatmedia.com
 backtension.com
 bagave.com
 bagsurprise.com
@@ -1657,6 +1660,7 @@ buddycanvas.com
 budgetcarhire.112.2o7.net
 bugpuk.ru
 builderonlinecom.112.2o7.net
+bullseye.backbeatmedia.com
 bupachileagendaprod.112.2o7.net
 bupachilebupaprod.112.2o7.net
 bupachilebupaqa.112.2o7.net
@@ -1767,7 +1771,6 @@ cbsnfl.112.2o7.net
 cbspgatour.112.2o7.net
 cbsspln.112.2o7.net
 cbstelevisiondistribution.112.2o7.net
-cbzxy.com
 ccacheapcaribbean.112.2o7.net
 ccrgaviscom.112.2o7.net
 cdc.112.2o7.net
@@ -1881,6 +1884,7 @@ clickboothlnk.com
 clickbrokers.com
 clickcease.com
 clickdensity.com
+clickedyclick.com
 clickfuse.com
 clickhereforcellphones.com
 clickngo.top
@@ -2058,7 +2062,6 @@ cpusall.112.2o7.net
 cpx.to
 cpxinteractive.com
 cqcounter.com
-crabbychin.com
 craktraffic.com
 crashchance.com
 crashlytics.com
@@ -2623,6 +2626,7 @@ gp.dejanews.com
 gpaper107.112.2o7.net
 gpapercareer.112.2o7.net
 gpapermom104.112.2o7.net
+grammarbaby.com
 grandfatherguitar.com
 granlite.com
 grapeshot.co.uk
@@ -3741,6 +3745,7 @@ orlandoinfocom.112.2o7.net
 osiristrading.112.2o7.net
 ota.cartrawler.com
 otheve.beacon.qq.com
+otidapi.com
 ottacknet.112.2o7.net
 ottdailytidingscom.112.2o7.net
 otto-images.developershed.com
@@ -3772,6 +3777,7 @@ pageranktop.com
 painstakingpickle.com
 paleleaf.com
 pandasoftware.112.2o7.net
+pangle.io
 panickypancake.com
 panoramicplane.com
 parachutehome.sjv.io
@@ -4184,6 +4190,7 @@ s.adroll.com
 s.appreports.net
 s.click.aliexpress.com
 s.dmmew.com
+s.onlinharshmadia.com
 s.uuidksinc.net
 s20dh7e9dh.com
 s2d6.com
@@ -4348,6 +4355,7 @@ servedbyadbutler.com
 servedbyopenx.com
 servethis.com
 services.hearstmags.com
+session-replay.browser-intake-datadoghq.com
 session.bugsnag.kindle.amazon.dev
 sessioncam.com
 sevenoneintermedia.112.2o7.net
@@ -4933,6 +4941,7 @@ sympmsnglobalen.112.2o7.net
 sympmsnmusic.112.2o7.net
 synacor.112.2o7.net
 synchronyglobalprod.112.2o7.net
+synctrack.io
 synonymoussticks.com
 systemssummit.com
 t.appsflyer.com
@@ -4971,7 +4980,6 @@ tags.tiqcdn.com
 tagtoo.com
 tailsweep.com
 tailsweep.se
-takethatad.com
 tamgrt.com
 tangibleteam.com
 tangomedia.112.2o7.net
@@ -5084,7 +5092,6 @@ tinytendency.com
 tiresomethunder.com
 tjx.112.2o7.net
 tkbo.com
-tls.telemetry.swe.quicinc.com
 tlvmedia.com
 tm.br.de
 tmslexus.112.2o7.net
@@ -5153,12 +5160,14 @@ tracker.bannerflow.com
 tracker.cdnbye.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
+tracker.metricool.com
 tracker.mmdlv.it
 tracker.optin-lead.com
 tracker.samplicio.us
 tracking.adstrategysites.com
 tracking.casheddy.com
 tracking.cybertips.uk
+tracking.effinity.fr
 tracking.epicgames.com
 tracking.gauchosurf.com
 tracking.hostgator.com
@@ -5274,6 +5283,7 @@ unbecominglamp.com
 understoodocean.com
 undertone.com
 unidentifiedanalytics.web.app
+unifybots.com
 universityofchicagograduateschool.122.2o7.net
 unloadyourself.com
 unruly.co
@@ -5509,7 +5519,6 @@ www.kaplanindex.com
 www.photo-ads.co.uk
 www8.glam.com
 wwwpromoter.com
-x-traceur.com
 x6.yakiuchi.com
 xad.com
 xapads.com

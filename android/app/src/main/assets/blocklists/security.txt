@@ -1,4 +1,4 @@
-# Centium security (trackers + malware) list. Generated 2026-12-07. Do not edit by hand.
+# Centium security (trackers + malware) list. Generated 2026-12-14. Do not edit by hand.
 1-1ads.com
 101com.com
 102.112.2o7.net
@@ -277,7 +277,6 @@ adcast.deviantart.com
 adcel.co
 adcell.de
 adcenter.net
-adclick.com
 adclient1.tucows.com
 adcolony.com
 adcomplete.com
@@ -778,7 +777,6 @@ adserver.portugalmail.net
 adserver.pressboard.ca
 adserver.sanomawsoy.fi
 adserver.sciflicks.com
-adserver.scr.sk
 adserver.smgfiles.com
 adserver.trojaner-info.de
 adserver.tupolska.com
@@ -798,6 +796,7 @@ adserving.unibet.com
 adservingfront.com
 adservrs.com
 adservrs.com.edgekey.net
+adsfac.eu
 adsfac.net
 adshrink.it
 adside.com
@@ -1034,7 +1033,6 @@ ameritradeamerivest.112.2o7.net
 ameritradeogilvy.112.2o7.net
 amexopenprod.122.2o7.net
 amgpprod.112.2o7.net
-amidsttruly.com
 ampacr6prod.112.2o7.net
 ampscamp.net
 amsstellensucheneuwebsiteproduction.112.2o7.net
@@ -1089,6 +1087,7 @@ analytics.eleague.com
 analytics.esporteinterativo.com.br
 analytics.ewz.ch
 analytics.ext.go-tellm.com
+analytics.falais.com
 analytics.firstcitizens.com
 analytics.fishtrack.com
 analytics.futuro360.com
@@ -1494,7 +1493,6 @@ benefits.sovendus.com
 benfly.net
 bentleysystems.122.2o7.net
 berlinairportcorporateprd.112.2o7.net
-berp.com
 berrytots.com
 bertelwissenprod.122.2o7.net
 bespoke.iln8.net
@@ -1812,7 +1810,6 @@ chgwyndham.112.2o7.net
 chicagosuntimes.122.2o7.net
 childlikecrowd.com
 chillingtofu.com
-chitika.net
 chubbycreature.com
 chumtv.122.2o7.net
 ciaocom.122.2o7.net
@@ -1980,7 +1977,6 @@ communications.melitaltd.com
 compactbanner.com
 comparereaction.com
 compilework.com
-comprabanner.it
 computerworldcom.112.2o7.net
 concursolutionseudatacenter.112.2o7.net
 concursolutionsusdatacenter.112.2o7.net
@@ -2169,7 +2165,6 @@ dexdexprod.112.2o7.net
 dfbfussballdeprod.112.2o7.net
 dgag.112.2o7.net
 dianomi.com
-dicecandies.com
 didtheyreadit.com
 digestiondrawer.com
 digital-ads.s3.amazonaws.com
@@ -2428,6 +2423,7 @@ fast-redirecting.com
 fastclick.com
 fastclick.com.edgesuite.net
 fastclick.net
+fastertrain.com
 fastly-insights.com
 faultycanvas.com
 fave.co
@@ -3036,6 +3032,7 @@ lifeimpressions.net
 liftdna.com
 ligatus.com
 ligatus.de
+lighteatery.com
 lightspeedcash.com
 lightstep.medium.systems
 lijit.com
@@ -3406,6 +3403,7 @@ monsterpops.com
 montblanc.122.2o7.net
 montblanccom.122.2o7.net
 mookie1.com
+moonwager.com
 mopub.com
 morefolks.com
 mormonorg.112.2o7.net
@@ -3914,7 +3912,6 @@ powerium.net
 poweronemedia.122.2o7.net
 ppc.adhere.marchex.com
 pr-star.de
-praddpro.de
 prchecker.info
 prebid.org
 predictad.com
@@ -4381,7 +4378,6 @@ showads.pubmatic.com
 shrillspoon.com
 shxtrk.com
 sicksmash.com
-sidebar.angelfire.com
 signalayer.com
 signalszone.com
 sillyscrew.com
@@ -4826,6 +4822,7 @@ srvtrck.com
 srwww1.com
 sshowads.pubmatic.com
 sskzlabs.com
+sstrk.printemps.com
 st.dynamicyield.com
 st.pubmatic.com
 stack-sonar.com
@@ -5115,6 +5112,7 @@ toplista.mw.hu
 toplistcity.com
 topsir.com
 topsites.com.br
+topsolutions.ttrk.io
 topstats.com
 torstardigital.122.2o7.net
 totemcash.com
@@ -5230,14 +5228,18 @@ triplelift.com
 triptease.io
 trk.4ff.pro
 trk.bc.shutterfly.com
+trk.cultura.com
+trk.gamebassadors.network
 trk.pinterest.com
 trk.techtarget.com
+trk.verify-session.com
 trk1.avdlink.net
 trk42.net
 trkm.mg.thegoodybag.co.uk
 trkn.us
 trkoptimizer.com
 trkpnt.ongage.net
+trkr.aso1.net
 trkweb.clinch.co
 trmit.com
 truckstomatoes.com
@@ -5414,6 +5416,7 @@ vpon.com
 vrs.cz
 vrsmicros38msfteducationstorepr.112.2o7.net
 vtracy.de
+vtrk.dv.tech
 vungle.com
 w55c.net
 wa.and.co.uk

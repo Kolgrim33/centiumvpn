@@ -1,4 +1,4 @@
-# Centium security (trackers + malware) list. Generated 2026-12-14. Do not edit by hand.
+# Centium security (trackers + malware) list. Generated 2026-12-21. Do not edit by hand.
 1-1ads.com
 101com.com
 102.112.2o7.net
@@ -700,6 +700,7 @@ ads1.msn.com
 ads1.virtual-nights.com
 ads10.speedbit.com
 ads180.com
+ads2-adnow.com
 ads2.contentabc.com
 ads2.femmefab.nl
 ads2.gamecity.net
@@ -793,6 +794,7 @@ adserverxxl.de
 adservice.google.com
 adservice.google.com.mt
 adserving.unibet.com
+adservingfactory.com
 adservingfront.com
 adservrs.com
 adservrs.com.edgekey.net
@@ -1034,7 +1036,6 @@ ameritradeogilvy.112.2o7.net
 amexopenprod.122.2o7.net
 amgpprod.112.2o7.net
 ampacr6prod.112.2o7.net
-ampscamp.net
 amsstellensucheneuwebsiteproduction.112.2o7.net
 amswebproduction.112.2o7.net
 amung.us
@@ -1159,7 +1160,6 @@ analytics.unsw.edu.au
 analytics.xelondigital.com
 analytics.xoomenergy.com
 analytics.yahoo.com
-analyticsapi.happypancake.net
 analyticsresults.bildungsforum.datev.de
 analyticsresults.datev-karriereblog.de
 analyticsresults.datev-magazin.de
@@ -1977,6 +1977,7 @@ communications.melitaltd.com
 compactbanner.com
 comparereaction.com
 compilework.com
+comprabanner.it
 computerworldcom.112.2o7.net
 concursolutionseudatacenter.112.2o7.net
 concursolutionsusdatacenter.112.2o7.net
@@ -2042,7 +2043,6 @@ counter.yadro.ru
 counting.kmindex.ru
 coupling-media.de
 couponchief.122.2o7.net
-cowbelltime.com
 coxhsi.112.2o7.net
 coxmt.com
 coxnet.112.2o7.net
@@ -2202,7 +2202,6 @@ dogcollarfavourbluff.com
 domaining.in
 domdex.com
 dominionenterprises.112.2o7.net
-doqpm.click
 dotmetrics.net
 dotomi.com
 dotster.112.2o7.net
@@ -2342,6 +2341,7 @@ evencoating.com
 eventbrite.122.2o7.net
 eventexistence.com
 events-eu.freshsuccess.com
+events-temp.artlist.io
 events-us.freshsuccess.com
 events.hotjar.io
 evepdaggiesports.112.2o7.net
@@ -2766,7 +2766,6 @@ ibibo.112.2o7.net
 ibillboard.com
 ice.112.2o7.net
 icptrack.com
-icywinter.com
 id5-sync.com
 idealadvertising.net
 idevaffiliate.com
@@ -2790,7 +2789,6 @@ imeem.112.2o7.net
 img.prohardver.hu
 imgpromo.easyrencontre.com
 imiliving.122.2o7.net
-immensehoney.com
 imonomy.com
 imp.i312864.net
 impchkdsp.com
@@ -2853,7 +2851,6 @@ interreklame.de
 intouchsolutions.112.2o7.net
 intuitinc.122.2o7.net
 ioam.de
-ip.ro
 ipcmarieclaireprod.122.2o7.net
 ipcmedia.122.2o7.net
 ipcnowprod.122.2o7.net
@@ -3546,6 +3543,7 @@ newcom.122.2o7.net
 newlook.112.2o7.net
 newnet.qsrch.com
 newnudecash.com
+news-bobeho.com
 news-cdn.site
 newsadsppush.com
 newsbotnet.com
@@ -3670,7 +3668,6 @@ offer.sponsorpay.com
 offerforge.com
 offermatica.com
 offers.gateway-lts450.com
-offers.ltsc-has.com
 offshoregeology.com
 ogads-pa.googleapis.com
 oglasi.posjetnica.com
@@ -4187,6 +4184,7 @@ s.adroll.com
 s.appreports.net
 s.click.aliexpress.com
 s.dmmew.com
+s.ocado.com
 s.onlinharshmadia.com
 s.uuidksinc.net
 s20dh7e9dh.com
@@ -4339,7 +4337,6 @@ sedotracker.com
 segment-cdn.producthunt.com
 selectivesummer.com
 semasio.net
-sendmepixel.com
 senshukai.122.2o7.net
 sento.122.2o7.net
 seraphichorizon.com
@@ -4761,7 +4758,6 @@ sombersea.com
 sombersquirrel.com
 sombersurprise.com
 sometrics.netapp.com
-somniture.stuff.co.nz
 somoaudience.com
 sonobi.com
 sonychina.112.2o7.net
@@ -5156,6 +5152,7 @@ trackedlink.net
 trackedweb.net
 tracker.bannerflow.com
 tracker.cdnbye.com
+tracker.clawodoo.com
 tracker.colatv88xb.cc
 tracker.icerocket.com
 tracker.metricool.com
@@ -5261,6 +5258,7 @@ turn.com
 turnerclassic.112.2o7.net
 turnersports.112.2o7.net
 tvguide.112.2o7.net
+tvscipixel.com
 twcimaxweb.112.2o7.net
 twelvedawn.com
 twisty.net

@@ -1,4 +1,4 @@
-# Centium security (trackers + malware) list. Generated 2026-12-21. Do not edit by hand.
+# Centium security (trackers + malware) list. Generated 2026-12-28. Do not edit by hand.
 1-1ads.com
 101com.com
 102.112.2o7.net
@@ -436,8 +436,6 @@ ads-bilek.com
 ads-dev.pinterest.com
 ads-game-187f4.firebaseapp.com
 ads-img.mozilla.org
-ads-impressions.com
-ads-monitor.xyz
 ads-twitter.com
 ads.365.mk
 ads.5ci.lt
@@ -694,7 +692,6 @@ ads.yimg.com
 ads.yldmgrimg.net
 ads.youtube.com
 ads.yumenetworks.com
-ads.zorvec.name
 ads1-adnow.com
 ads1.msn.com
 ads1.virtual-nights.com
@@ -926,7 +923,6 @@ aetv.112.2o7.net
 af-ad.co.uk
 affargenus.112.2o7.net
 affec.tv
-affectionknit.com
 affilcrtopcolle.112.2o7.net
 affili.net
 affiliate.1800flowers.com
@@ -1291,7 +1287,6 @@ as.webmd.com
 as2.adserverhd.com
 asahibeer.112.2o7.net
 aserv.motorsgate.com
-asewlfjqwlflkew.com
 asiainspection.122.2o7.net
 asiamlweb.112.2o7.net
 askdriver.com
@@ -1558,6 +1553,7 @@ blueconic.com
 blueconic.net
 bluekai.com
 bluelithium.com
+bluenest.net
 bluewhaleweb.com
 blushingbeast.com
 blushingbread.com
@@ -1801,7 +1797,6 @@ chartbeat.com
 chartbeat.net
 chartboost.com
 chchoice.112.2o7.net
-checkmyimp.com
 checkstat.nl
 cherriescare.com
 chghowardjohnson.112.2o7.net
@@ -2095,7 +2090,6 @@ curbminers.com
 curiousmetal.com
 curtaincows.com
 curveshore.com
-cushiondrum.com
 customad.cnn.com
 customads.co
 customerevents.netflix.com
@@ -2175,7 +2169,6 @@ direct-promo.pro
 directaclick.com
 directorym.com
 discountclick.com
-discover-tech.io
 discovercard.112.2o7.net
 discoverydpgolfglobal.112.2o7.net
 discreetfield.com
@@ -3452,7 +3445,6 @@ mswlspcmktdev.112.2o7.net
 mswmwpapolloprod.122.2o7.net
 mtrcs.samba.tv
 mtree.com
-mtrtb.com
 mtvn.112.2o7.net
 multiply.112.2o7.net
 multiview.122.2o7.net
@@ -3482,7 +3474,6 @@ mysketchpad.com
 mystat-in.net
 mystat.pl
 mytop-in.net
-myweb3id.io
 n69.com
 naj.sk
 nakedly.ai
@@ -3858,7 +3849,6 @@ placed.com
 placeframe.com
 placidactivity.com
 planetout.122.2o7.net
-platc-tester.com
 plausible.avris.it
 plausibleio.workers.dev
 play4traffic.com
@@ -4372,6 +4362,7 @@ shockinggrass.com
 shopping.112.2o7.net
 shoppingads.com
 showads.pubmatic.com
+shredform.com
 shrillspoon.com
 shxtrk.com
 sicksmash.com
@@ -5391,7 +5382,6 @@ vintacom.112.2o7.net
 vintadream.112.2o7.net
 virginmedia.112.2o7.net
 virginmobile.122.2o7.net
-virtualvincent.com
 visiblemeasures.com
 visistat.com
 visitbox.de
@@ -5479,6 +5469,7 @@ widget.educationdynamics.com
 widget.privy.com
 widgets.teads-xo.com
 wikia-ads.wikia.com
+wikiquotations.com
 wileypublishing.112.2o7.net
 win.iqm.com
 window.nixnet.cz

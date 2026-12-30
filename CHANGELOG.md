@@ -3,6 +3,12 @@
 Each `## x.y.z` section becomes the GitHub release notes and the in-app
 "What's new" dialog. Write for users: what changed for them, in plain words.
 
+## 1.4.0
+- New: block trackers and ads inside the VPN. Turn it on under Settings, Blocking, and allow any site you still want. The Google Play version blocks trackers and malware only.
+- If Android closes Centium in the background, it now restarts and reconnects by itself.
+- Settings shows whether Android blocks traffic when Centium stops.
+- The quick settings tile now follows the connection state.
+
 ## 1.3.0
 - Centium now works where Tor is blocked. If a direct connection doesn't get through, it switches to Snowflake, then to obfs4 bridges, by itself, and remembers what worked for next time.
 - In Settings you can pick Snowflake or obfs4 yourself, or paste your own obfs4, Snowflake or WebTunnel bridges.

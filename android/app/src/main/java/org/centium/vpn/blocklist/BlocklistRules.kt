@@ -33,6 +33,9 @@ object BlocklistRules {
         return if (DOMAIN.matches(s)) s else null
     }
 
+    /** True if at least one line is a usable domain, so a truncated or garbage file is rejected. */
+    fun hasDomains(lines: Sequence<String>): Boolean = lines.any { cleanDomain(it) != null }
+
     /**
      * Builds the active domain set: the security list, plus the ads list when [includeAds],
      * minus the user's allowlist, deduplicated and sorted for a stable file.

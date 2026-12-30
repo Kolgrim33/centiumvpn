@@ -82,11 +82,18 @@ class CentiumVpnService : VpnService() {
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
-            ACTION_DISCONNECT -> stopVpn()
-            // SERVICE_INTERFACE / null: started by Android's Always-on VPN
+            ACTION_DISCONNECT -> {
+                stopVpn()
+                return START_NOT_STICKY
+            }
+            // SERVICE_INTERFACE / null: started by Android's Always-on VPN, or restarted after
+            // Android killed the process while connected
             ACTION_CONNECT, SERVICE_INTERFACE, null -> {
                 if (!enterForeground()) return START_NOT_STICKY
                 startVpn(CentiumApplication.instance.preferencesRepository.getConfig())
+                // Sticky, so a killed process reconnects instead of leaving traffic unprotected.
+                // An explicit disconnect or failure calls stopSelf(), which cancels the restart.
+                return START_STICKY
             }
         }
         return START_NOT_STICKY

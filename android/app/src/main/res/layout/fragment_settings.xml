@@ -59,7 +59,10 @@
             <LinearLayout style="@style/Centium.Row">
                 <LinearLayout style="@style/Centium.RowText">
                     <TextView style="@style/Centium.RowTitle" android:text="@string/settings_always_on" />
-                    <TextView style="@style/Centium.RowSummary" android:text="@string/settings_always_on_summary" />
+                    <TextView
+                        android:id="@+id/tvAlwaysOnSummary"
+                        style="@style/Centium.RowSummary"
+                        android:text="@string/settings_always_on_summary" />
                 </LinearLayout>
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnOpenVpnSettings"

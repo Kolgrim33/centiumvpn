@@ -50,7 +50,9 @@ class BlocklistManager(
     private fun readCategory(name: String): List<String> {
         val downloaded = File(dir, "$name.dl")
         if (downloaded.exists() && downloaded.length() > 0) {
-            return runCatching { downloaded.readLines() }.getOrDefault(emptyList())
+            // A damaged download must not silence blocking; fall through to the bundled list.
+            val lines = runCatching { downloaded.readLines() }.getOrDefault(emptyList())
+            if (BlocklistRules.hasDomains(lines.asSequence())) return lines
         }
         return runCatching {
             context.assets.open("blocklists/$name.txt").bufferedReader().use { it.readLines() }
@@ -81,10 +83,17 @@ class BlocklistManager(
         for (name in categories) {
             val ok = runCatching {
                 client.newCall(Request.Builder().url("$BASE_URL/$name.txt").build()).execute().use { res ->
-                    val body = res.body?.string()
-                    if (res.isSuccessful && !body.isNullOrBlank()) {
-                        File(dir, "$name.dl").writeText(body)
-                        true
+                    val body = if (res.isSuccessful) readCapped(res.body) else null
+                    if (!body.isNullOrBlank() && BlocklistRules.hasDomains(body.lineSequence())) {
+                        // Write beside the target and rename, so a crash never leaves a half-written list.
+                        val tmp = File(dir, "$name.dl.tmp")
+                        tmp.writeText(body)
+                        if (!tmp.renameTo(File(dir, "$name.dl"))) {
+                            tmp.delete()
+                            false
+                        } else {
+                            true
+                        }
                     } else {
                         false
                     }
@@ -95,7 +104,25 @@ class BlocklistManager(
         if (anyOk) prefs.blocklistUpdatedAt = System.currentTimeMillis()
     }
 
+    /** Reads the body as text, or null if it is larger than [MAX_LIST_BYTES]. */
+    private fun readCapped(body: okhttp3.ResponseBody?): String? {
+        body ?: return null
+        if (body.contentLength() > MAX_LIST_BYTES) return null
+        val out = java.io.ByteArrayOutputStream()
+        val buffer = ByteArray(16 * 1024)
+        body.byteStream().use { input ->
+            while (true) {
+                val n = input.read(buffer)
+                if (n < 0) break
+                if (out.size() + n > MAX_LIST_BYTES) return null
+                out.write(buffer, 0, n)
+            }
+        }
+        return out.toString(Charsets.UTF_8.name())
+    }
+
     companion object {
+        private const val MAX_LIST_BYTES = 8L * 1024 * 1024
         private const val SECURITY = "security"
         private const val ADS = "ads"
         private const val BASE_URL = "https://centium.web.app/blocklists"

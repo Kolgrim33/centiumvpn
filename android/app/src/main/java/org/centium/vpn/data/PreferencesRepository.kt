@@ -12,10 +12,12 @@ class PreferencesRepository(context: Context) {
         migrate()
     }
 
-    /** The route that last connected in Automatic mode, tried first next time. */
-    var lastWorkingRoute: Route?
-        get() = Route.entries.firstOrNull { it.name == prefs.getString(KEY_LAST_ROUTE, null) }
-        set(value) = prefs.edit().putString(KEY_LAST_ROUTE, value?.name).apply()
+    /** The route that last connected on [network] in Automatic mode, tried first there. */
+    fun lastWorkingRoute(network: String): Route? =
+        Route.entries.firstOrNull { it.name == prefs.getString(KEY_LAST_ROUTE + network, null) }
+
+    fun setLastWorkingRoute(network: String, route: Route) =
+        prefs.edit().putString(KEY_LAST_ROUTE + network, route.name).apply()
 
     /** Domains the user allows past the blocklist (one per line, exactly as entered). */
     var adBlockAllowlist: String
@@ -85,7 +87,7 @@ class PreferencesRepository(context: Context) {
         private const val KEY_BLOCKLIST_UPDATED = "blocklist_updated_at"
         private const val KEY_TIMEOUT = "connection_timeout"
         private const val KEY_DISALLOWED_PKGS = "disallowed_packages"
-        private const val KEY_LAST_ROUTE = "last_working_route"
+        private const val KEY_LAST_ROUTE = "last_working_route:"
         private const val KEY_SCHEMA = "prefs_schema"
     }
 }

@@ -144,7 +144,7 @@ class ConnectionFragment : Fragment() {
                 getString(R.string.headline_disconnecting) to getString(R.string.body_disconnecting)
             held -> getString(R.string.headline_blocked) to getString(R.string.body_blocked)
             connected -> getString(R.string.headline_on) to getString(R.string.body_on)
-            state.isTransitioning -> getString(R.string.headline_building) to buildingBody(state, snap.bootstrap)
+            state.isTransitioning -> getString(R.string.headline_building) to buildingBody(state, snap.bootstrap, snap.message)
             state == ConnectionState.ERROR -> getString(R.string.headline_error) to snap.message
             else -> getString(R.string.headline_off) to getString(R.string.body_off)
         }
@@ -168,8 +168,10 @@ class ConnectionFragment : Fragment() {
         renderButton(state, held)
     }
 
-    private fun buildingBody(state: ConnectionState, bootstrap: Int): String = when (state) {
-        ConnectionState.STARTING_TOR, ConnectionState.WAITING_FOR_BOOTSTRAP, ConnectionState.RECONNECTING ->
+    private fun buildingBody(state: ConnectionState, bootstrap: Int, message: String): String = when (state) {
+        ConnectionState.WAITING_FOR_BOOTSTRAP ->
+            message + "\n" + getString(R.string.body_bootstrap, bootstrap.coerceIn(0, 100))
+        ConnectionState.STARTING_TOR, ConnectionState.RECONNECTING ->
             getString(R.string.body_bootstrap, bootstrap.coerceIn(0, 100))
         ConnectionState.VERIFYING_PROTECTION -> getString(R.string.body_verifying)
         else -> getString(R.string.body_tunnel)

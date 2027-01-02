@@ -13,7 +13,7 @@ Connect flow (`vpn/CentiumVpnService.kt`):
    - Control goes over TorService's Unix socket via jtorctl; there are no fixed ports.
    - Tor starts with `DisableNetwork 1`. Every route is applied live over the control connection (Tor can't safely be restarted in-process).
 2. `connectThroughFirstWorkingRoute` tries the routes `tor/ConnectStrategy` picks until one bootstraps to 100%:
-   - **Automatic** (default): direct → Snowflake → obfs4, starting with the route that worked last (`lastWorkingRoute` pref). An explicit Settings choice is the only route tried.
+   - **Automatic** (default): direct → Snowflake → obfs4, starting with the route that last worked on this network (`ConnectStrategy.networkKey`). An explicit Settings choice is the only route tried.
    - **Applying a route** (`TorManager.applyRoute`): start the transports it needs, `SETCONF DisableNetwork=1`, `RESETCONF` the route keys, then `SETCONF` the new bridges with `DisableNetwork 0` last.
    - **Blocked vs slow** (`tor/BootstrapWatch`): a route that hasn't reached 15% (talked to a relay) within 30 s direct, 40 s obfs4 or 75 s Snowflake is blocked, so the next is tried. Past 15% it gets the full timeout. The last route is never cut short.
 3. `vpn/TunConfiguration` builds the TUN.

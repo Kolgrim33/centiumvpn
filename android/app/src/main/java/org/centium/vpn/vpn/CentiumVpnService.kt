@@ -3,7 +3,10 @@ package org.centium.vpn.vpn
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
 import android.net.VpnService
+import android.telephony.TelephonyManager
 import android.os.Binder
 import android.os.Build
 import android.os.IBinder
@@ -37,6 +40,7 @@ import org.centium.vpn.notifications.VpnNotificationManager
 import org.centium.vpn.security.FailClosedGuard
 import org.centium.vpn.tor.BootstrapWatch
 import org.centium.vpn.tor.ConnectStrategy
+import org.centium.vpn.tor.Route
 import org.centium.vpn.tor.TorManager
 
 class CentiumVpnService : VpnService() {
@@ -70,10 +74,8 @@ class CentiumVpnService : VpnService() {
 
         torManager = TorManager(
             context = this,
-            onBootstrapProgress = { percent, msg ->
-                _bootstrapPercent.value = percent
-                _statusMessage.value = msg
-            },
+            // Tor's own summary goes to the log; the status keeps saying which route is being tried
+            onBootstrapProgress = { percent, _ -> _bootstrapPercent.value = percent },
             onLog = { log -> addLog(log) }
         )
 
@@ -245,15 +247,22 @@ class CentiumVpnService : VpnService() {
     private suspend fun connectThroughFirstWorkingRoute(config: CentiumConfig) {
         val prefs = CentiumApplication.instance.preferencesRepository
         val automatic = config.bridgeMode == BridgeMode.AUTO
-        val routes = ConnectStrategy.routes(config, prefs.lastWorkingRoute)
+        val network = currentNetworkKey()
+        val routes = ConnectStrategy.routes(config, prefs.lastWorkingRoute(network))
         val totalMillis = config.connectionTimeoutSeconds * 1000L
 
+        var previous: Route? = null
+        var previousBlocked = false
         routes.forEachIndexed { index, route ->
             val hasFallback = index < routes.lastIndex
+            val online = getSystemService(ConnectivityManager::class.java).activeNetwork != null
+            _bootstrapPercent.value = 0
             updateState(
                 ConnectionState.WAITING_FOR_BOOTSTRAP,
-                if (index == 0) "Connecting through ${route.label}..." else "Tor looks blocked here. Trying ${route.label}..."
+                ConnectStrategy.progressMessage(route, previous, previousBlocked, online)
             )
+            previous = route
+            previousBlocked = false
             addLog("[Route] Trying ${route.label}")
 
             try {
@@ -270,10 +279,13 @@ class CentiumVpnService : VpnService() {
             when (torManager.waitForBootstrap(watch)) {
                 BootstrapWatch.Verdict.DONE -> {
                     addLog("[Route] Connected through ${route.label}")
-                    if (automatic) prefs.lastWorkingRoute = route
+                    if (automatic) prefs.setLastWorkingRoute(network, route)
                     return
                 }
-                BootstrapWatch.Verdict.BLOCKED -> addLog("[Route] ${route.label} didn't reach a relay in time")
+                BootstrapWatch.Verdict.BLOCKED -> {
+                    previousBlocked = true
+                    addLog("[Route] ${route.label} didn't reach a relay in time")
+                }
                 else -> addLog("[Route] ${route.label} timed out")
             }
         }
@@ -281,6 +293,23 @@ class CentiumVpnService : VpnService() {
         throw IllegalStateException(
             if (automatic) "Couldn't reach Tor, even through bridges. Check your internet, or add your own bridges in Settings."
             else "Tor could not connect to the network (timed out)"
+        )
+    }
+
+    // Centium is excluded from its own TUN, so activeNetwork is the real one underneath
+    private fun currentNetworkKey(): String {
+        val connectivity = getSystemService(ConnectivityManager::class.java)
+        val network = connectivity.activeNetwork
+        val mobile = connectivity.getNetworkCapabilities(network)
+            ?.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR) == true
+        val link = connectivity.getLinkProperties(network)
+        return ConnectStrategy.networkKey(
+            carrier = if (mobile) getSystemService(TelephonyManager::class.java).networkOperatorName else null,
+            routerDetails = link?.let { properties ->
+                properties.routes.mapNotNull { it.gateway?.hostAddress } +
+                    properties.dnsServers.mapNotNull { it.hostAddress } +
+                    listOfNotNull(properties.domains)
+            }.orEmpty()
         )
     }
 

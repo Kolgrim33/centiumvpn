@@ -3,7 +3,9 @@
 Each `## x.y.z` section becomes the GitHub release notes and the in-app
 "What's new" dialog. Write for users: what changed for them, in plain words.
 
-## 1.4.0
+## 1.4.1
+- While connecting, Centium now says what it's doing in plain words, such as when your network seems to be blocking Tor or you have no internet.
+- It remembers which route worked on each network, and tries that one first next time.
 - New: block trackers and ads inside the VPN. Turn it on under Settings, Blocking, and allow any site you still want. The Google Play version blocks trackers and malware only.
 - If Android closes Centium in the background, it now restarts and reconnects by itself.
 - Settings shows whether Android blocks traffic when Centium stops.

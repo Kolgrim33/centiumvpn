@@ -1,0 +1,6 @@
+- Block trackers and malware (and ads, outside Google Play) under Settings, Blocking.
+- Plain-language messages while connecting.
+- Remembers which route worked on each network.
+- Reconnects by itself if Android closes it.
+- Settings shows whether Android blocks traffic when Centium stops.
+- The quick settings tile now follows the connection state.
